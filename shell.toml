@@ -1,0 +1,127 @@
+# Is There Anybody Out There? — Omarchy 4.6 Shell Theme (Bar, Launcher, Menus, Notifications, Lockscreen, OSD)
+# Deep Charcoal (#111216) & Dark Side Void (#090a0d) surfaces, Off-White Wall Brick (#e2e4ec)
+# & Bright Chalk White (#f5f6fa) typography, Deep Indigo Shadow (#2c2740) selection,
+# Heavy Slate Gray (#1d2029) raised surfaces, and full 6-stop Dark Side Prism rainbow borders.
+
+[bar]
+background       = "#111216"
+background-alpha = 0.94
+text             = "#e2e4ec"
+active           = "#00b8e6"
+scale-with-font  = true
+size-horizontal  = 26
+size-vertical    = 28
+
+[hyprland]
+active-border            = "rgba(e040fbee) rgba(6e56ffee) rgba(00d2ffee) rgba(38d97cee) rgba(ffb830ee) rgba(ff3b5cee) 45deg"
+active-border-foreground = "rgba(e040fbee) rgba(00d2ffee) rgba(ff3b5cee) 45deg"
+
+[controls]
+normal-color        = "#e2e4ec"
+normal-fill-alpha   = 0.05
+normal-border       = "#1d2029"
+normal-border-width = 1
+normal-border-alpha = 0.78
+
+hover-cursor-color        = "#f5f6fa"
+hover-cursor-fill-alpha   = 0.12
+hover-cursor-border       = "#00b8e6"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.80
+
+focus-color        = "#00b8e6"
+focus-fill-alpha   = 0.14
+focus-border       = "#d938c7"
+focus-border-width = 1
+focus-border-alpha = 0.85
+
+selected-color        = "#2c2740"
+selected-fill-alpha   = 0.84
+selected-border       = "#00b8e6"
+selected-border-width = 1
+selected-border-alpha = 0.92
+
+pressed-fill-alpha   = 0.30
+selection-fill-alpha = 0.56
+
+[popups]
+background       = "#090a0d"
+background-alpha = 0.96
+text             = "#e2e4ec"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+
+[tooltip]
+background       = "#090a0d"
+background-alpha = 0.97
+text             = "#f5f6fa"
+border           = "hyprland.active-border-foreground"
+border-alpha     = 1.0
+
+[notifications]
+background       = "#090a0d"
+background-alpha = 0.96
+text             = "#e2e4ec"
+border           = "hyprland.active-border"
+border-alpha     = 1.0
+countdown        = "#00b8e6"
+
+[launcher]
+background                = "#111216"
+background-alpha          = 0.96
+text                      = "#e2e4ec"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+scrim                     = "#050608"
+scrim-alpha               = 0.74
+selected-background       = "#2c2740"
+selected-background-alpha = 0.88
+selected-text             = "#f5f6fa"
+selected-border           = "#00b8e6"
+selected-border-alpha     = 0.92
+
+[menu]
+background                = "#111216"
+background-alpha          = 0.96
+text                      = "#e2e4ec"
+border                    = "hyprland.active-border-foreground"
+border-alpha              = 1.0
+scrim                     = "#050608"
+scrim-alpha               = 0.74
+selected-background       = "#2c2740"
+selected-background-alpha = 0.88
+selected-text             = "#f5f6fa"
+selected-border           = "#f062e0"
+selected-border-alpha     = 0.90
+
+[polkit]
+background       = "#090a0d"
+background-alpha = 0.98
+text             = "#e2e4ec"
+text-error       = "#ff5c77"
+border           = "hyprland.active-border"
+border-error     = "#e63956"
+border-alpha     = 1.0
+scrim            = "#050608"
+scrim-alpha      = 0.76
+accent           = "#00b8e6"
+
+[lock]
+background       = "#111216"
+background-alpha = 0.88
+text             = "#f5f6fa"
+placeholder      = "#7d8291"
+text-error       = "#ff5c77"
+border           = "rgba(e040fbee) rgba(00d2ffee) rgba(ff3b5cee) 45deg"
+border-active    = "hyprland.active-border"
+border-error     = "#e63956"
+border-alpha     = 1.0
+selection        = "#00b8e6"
+selection-alpha  = 0.45
+
+[image-picker]
+text                    = "#e2e4ec"
+selected-border         = "#00b8e6"
+selected-border-alpha   = 1.0
+unselected-border       = "#1d2029"
+unselected-border-alpha = 0.65

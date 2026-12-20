@@ -1,0 +1,57 @@
+/* Is There Anybody Out There? — GTK 3 & GTK 4 Prism & Wall Palette */
+@define-color background #111216;
+@define-color surface #090a0d;
+@define-color selection_indigo #2c2740;
+@define-color raised_surface #1d2029;
+@define-color foreground #e2e4ec;
+@define-color bright_foreground #f5f6fa;
+@define-color mortar_gray #7d8291;
+@define-color prism_red #e63956;
+@define-color prism_red_bright #ff5c77;
+@define-color prism_green #2ec474;
+@define-color prism_green_bright #4ce090;
+@define-color prism_amber #f0a830;
+@define-color prism_amber_bright #ffc252;
+@define-color prism_blue #2b95ff;
+@define-color prism_blue_bright #5cb0ff;
+@define-color prism_pink #d938c7;
+@define-color prism_pink_bright #f062e0;
+@define-color prism_cyan #00b8e6;
+@define-color prism_cyan_bright #3ad4ff;
+
+@define-color window_bg_color @background;
+@define-color window_fg_color @foreground;
+@define-color view_bg_color @background;
+@define-color view_fg_color @foreground;
+@define-color sidebar_bg_color @surface;
+@define-color sidebar_fg_color @foreground;
+@define-color headerbar_bg_color @surface;
+@define-color headerbar_fg_color @bright_foreground;
+@define-color headerbar_border_color alpha(@raised_surface, 0.92);
+@define-color card_bg_color @surface;
+@define-color card_fg_color @foreground;
+@define-color popover_bg_color @surface;
+@define-color popover_fg_color @foreground;
+@define-color dialog_bg_color @surface;
+@define-color dialog_fg_color @foreground;
+
+@define-color accent_bg_color @prism_cyan;
+@define-color accent_fg_color @background;
+@define-color accent_color @prism_cyan_bright;
+@define-color destructive_bg_color @prism_red;
+@define-color destructive_fg_color @bright_foreground;
+@define-color success_bg_color @prism_green;
+@define-color success_fg_color @background;
+@define-color warning_bg_color @prism_amber;
+@define-color warning_fg_color @background;
+@define-color error_bg_color @prism_red_bright;
+@define-color error_fg_color @background;
+
+@define-color theme_fg_color @foreground;
+@define-color theme_text_color @foreground;
+@define-color theme_bg_color @background;
+@define-color theme_base_color @background;
+@define-color theme_selected_bg_color @selection_indigo;
+@define-color theme_selected_fg_color @bright_foreground;
+@define-color insensitive_fg_color @mortar_gray;
+@define-color borders alpha(@raised_surface, 0.92);

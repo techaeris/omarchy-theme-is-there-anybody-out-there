@@ -1,0 +1,4 @@
+name = PrismWall
+description = Is There Anybody Out There? — Geometric prism/delta pointer & 8-frame spectrum ring spinner for Omarchy
+version = 1.0
+cursors_directory = hyprcursors

@@ -1,0 +1,17 @@
+/* Is There Anybody Out There? — Waybar Palette */
+@define-color background #111216;
+@define-color surface #090a0d;
+@define-color foreground #e2e4ec;
+@define-color bright_foreground #f5f6fa;
+@define-color accent #00b8e6;
+@define-color accent_bright #3ad4ff;
+@define-color accent_secondary #d938c7;
+@define-color prism_red #e63956;
+@define-color prism_amber #f0a830;
+@define-color prism_green #2ec474;
+@define-color prism_blue #2b95ff;
+@define-color prism_pink #f062e0;
+@define-color selection #2c2740;
+@define-color muted #7d8291;
+@define-color critical #ff5c77;
+@define-color border #1d2029;

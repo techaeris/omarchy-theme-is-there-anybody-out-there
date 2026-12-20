@@ -1,0 +1,114 @@
+{
+  "$schema": "https://github.com/fastfetch-cli/fastfetch/raw/dev/doc/json_schema.json",
+  "logo": {
+    "type": "file",
+    "source": "~/.config/fastfetch/prism-wall.txt",
+    "color": {
+      "1": "38;2;226;228;236",
+      "2": "38;2;255;59;92",
+      "3": "38;2;255;184;48",
+      "4": "38;2;56;217;124",
+      "5": "38;2;0;210;255",
+      "6": "38;2;110;86;255",
+      "7": "38;2;224;64;251"
+    },
+    "padding": {
+      "top": 1,
+      "right": 3,
+      "left": 1
+    }
+  },
+  "display": {
+    "separator": "  ",
+    "disableLinewrap": true
+  },
+  "modules": [
+    "break",
+    {
+      "type": "custom",
+      "format": "\u001b[1;38;2;245;246;250mIS THERE ANYBODY OUT THERE?\u001b[0m \u001b[38;2;0;210;255m//\u001b[0m \u001b[38;2;224;64;251mPRISM & WALL\u001b[0m \u001b[38;2;125;130;145m•\u001b[0m \u001b[38;2;226;228;236m#111216\u001b[0m"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;255;59;92m━━━━━━━━━━\u001b[38;2;255;184;48m━━━━━━━━━━\u001b[38;2;56;217;124m━━━━━━━━━━\u001b[38;2;0;210;255m━━━━━━━━━━\u001b[38;2;110;86;255m━━━━━━━━━━\u001b[38;2;224;64;251m━━━━━━━━━━\u001b[0m"
+    },
+    {
+      "type": "title",
+      "key": "󰀄 Host    ",
+      "keyColor": "38;2;255;59;92",
+      "format": "{user-name}@{host-name}"
+    },
+    {
+      "type": "os",
+      "key": "󰣇 System  ",
+      "keyColor": "38;2;255;184;48"
+    },
+    {
+      "type": "kernel",
+      "key": " Kernel  ",
+      "keyColor": "38;2;56;217;124"
+    },
+    {
+      "type": "uptime",
+      "key": "󱫐 Uptime  ",
+      "keyColor": "38;2;0;210;255"
+    },
+    {
+      "type": "packages",
+      "key": "󰏖 Pkgs    ",
+      "keyColor": "38;2;110;86;255"
+    },
+    {
+      "type": "wm",
+      "key": " WM      ",
+      "keyColor": "38;2;224;64;251"
+    },
+    {
+      "type": "terminal",
+      "key": " Term    ",
+      "keyColor": "38;2;0;184;230"
+    },
+    {
+      "type": "terminalfont",
+      "key": " Font    ",
+      "keyColor": "38;2;226;228;236"
+    },
+    {
+      "type": "cpu",
+      "key": " CPU     ",
+      "keyColor": "38;2;255;184;48",
+      "format": "{name}"
+    },
+    {
+      "type": "gpu",
+      "key": " GPU     ",
+      "keyColor": "38;2;217;56;199",
+      "format": "{name}"
+    },
+    {
+      "type": "display",
+      "key": "󱄄 Panel   ",
+      "keyColor": "38;2;43;149;255"
+    },
+    {
+      "type": "memory",
+      "key": " Memory  ",
+      "keyColor": "38;2;46;196;116"
+    },
+    {
+      "type": "disk",
+      "key": "󰋊 Storage ",
+      "keyColor": "38;2;230;57;86",
+      "folders": "/"
+    },
+    {
+      "type": "custom",
+      "format": "\u001b[38;2;29;32;41m────────────────────────────────────────────────────────────\u001b[0m"
+    },
+    {
+      "type": "colors",
+      "symbol": "square"
+    },
+    "break"
+  ]
+}

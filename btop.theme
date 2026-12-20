@@ -1,0 +1,98 @@
+# Is There Anybody Out There? — btop Theme
+# Deep Charcoal (#111216), Dark Side Void (#090a0d), Heavy Slate Gray (#1d2029),
+# Deep Indigo Shadow (#2c2740), Off-White Wall Brick (#e2e4ec), Bright Chalk White (#f5f6fa),
+# and full Dark Side Prism Spectrum accents (Red, Amber, Green, Cyan, Blue, Pink/Purple).
+
+# Main background
+theme[main_bg]="#111216"
+
+# Main text color
+theme[main_fg]="#e2e4ec"
+
+# Title color for boxes
+theme[title]="#f5f6fa"
+
+# Highlight color for keyboard shortcuts
+theme[hi_fg]="#00b8e6"
+
+# Background color of selected item in processes box
+theme[selected_bg]="#2c2740"
+
+# Foreground color of selected item in processes box
+theme[selected_fg]="#f5f6fa"
+
+# Color of inactive/disabled text
+theme[inactive_fg]="#7d8291"
+
+# Color of text appearing on top of graphs
+theme[graph_text]="#e2e4ec"
+
+# Background color of the percentage meters
+theme[meter_bg]="#1d2029"
+
+# Misc colors for processes box
+theme[proc_misc]="#f062e0"
+
+# CPU, Memory, Network, Proc box outline colors
+theme[cpu_box]="#00b8e6"
+theme[mem_box]="#2ec474"
+theme[net_box]="#d938c7"
+theme[proc_box]="#f0a830"
+
+# Box divider line and small boxes line color
+theme[div_line]="#1d2029"
+
+# Temperature graph color (Prism Cyan -> Prism Amber -> Prism Red)
+theme[temp_start]="#00b8e6"
+theme[temp_mid]="#f0a830"
+theme[temp_end]="#e63956"
+
+# CPU graph colors (Prism Blue -> Prism Pink -> Prism Red)
+theme[cpu_start]="#2b95ff"
+theme[cpu_mid]="#d938c7"
+theme[cpu_end]="#ff5c77"
+
+# Mem/Disk free meter (Prism Green -> Bright Green -> Prism Cyan)
+theme[free_start]="#2ec474"
+theme[free_mid]="#4ce090"
+theme[free_end]="#3ad4ff"
+
+# Mem/Disk cached meter (Prism Blue -> Bright Blue -> Prism Cyan)
+theme[cached_start]="#2b95ff"
+theme[cached_mid]="#5cb0ff"
+theme[cached_end]="#3ad4ff"
+
+# Mem/Disk available meter (Prism Cyan -> Prism Green -> Prism Amber)
+theme[available_start]="#00b8e6"
+theme[available_mid]="#2ec474"
+theme[available_end]="#ffc252"
+
+# Mem/Disk used meter (Prism Amber -> Prism Pink -> Prism Red)
+theme[used_start]="#f0a830"
+theme[used_mid]="#d938c7"
+theme[used_end]="#ff5c77"
+
+# Download graph colors (Prism Cyan -> Bright Cyan -> Prism Green)
+theme[download_start]="#00b8e6"
+theme[download_mid]="#3ad4ff"
+theme[download_end]="#4ce090"
+
+# Upload graph colors (Prism Blue -> Prism Pink -> Prism Amber)
+theme[upload_start]="#2b95ff"
+theme[upload_mid]="#f062e0"
+theme[upload_end]="#ffc252"
+
+# Process box color gradient
+theme[process_start]="#00b8e6"
+theme[process_mid]="#d938c7"
+theme[process_end]="#ff5c77"
+
+# Graph gradient colors (Charcoal -> Full Dark Side Prism Spectrum)
+theme[gradient_color_0]="#111216"
+theme[gradient_color_1]="#2c2740"
+theme[gradient_color_2]="#2b95ff"
+theme[gradient_color_3]="#00b8e6"
+theme[gradient_color_4]="#2ec474"
+theme[gradient_color_5]="#f0a830"
+theme[gradient_color_6]="#d938c7"
+theme[gradient_color_7]="#ff5c77"

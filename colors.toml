@@ -1,0 +1,75 @@
+# Is There Anybody Out There? (`is-there-anybody-out-there`) — Omarchy 4.6+ Theme Palette
+# Built natively on Omarchy 4.6's colors.toml template engine
+# Surfaces: Deep Charcoal (#111216), Dark Side Void (#090a0d),
+#           Heavy Slate Gray (#1d2029), Deep Indigo Shadow (#2c2740)
+# Typography: Off-White Wall Brick (#e2e4ec), Bright Chalk White (#f5f6fa), Mortar Gray (#7d8291)
+# Accents: Full Dark Side Prism Spectrum — Red (#e63956 / #ff5c77), Green (#2ec474 / #4ce090),
+#          Amber (#f0a830 / #ffc252), Blue (#2b95ff / #5cb0ff), Pink/Purple (#d938c7 / #f062e0),
+#          Cyan (#00b8e6 / #3ad4ff)
+
+mode = "dark"
+
+# Core Accents & Surfaces
+accent = "#00b8e6"
+accent_secondary = "#d938c7"
+cursor = "#00d2ff"
+selection = "#2c2740"
+selection_background = "#2c2740"
+selection_foreground = "#f5f6fa"
+muted = "#7d8291"
+
+# Boot Splash & Login Accents
+splash_accent = "#00b8e6"
+splash_foreground = "#f5f6fa"
+
+# Backgrounds (Deep Charcoal, Dark Side Void & Heavy Slate Gray)
+background = "#111216"
+dark_surface = "#090a0d"
+dark_background = "#090a0d"
+darker_background = "#050608"
+lighter_background = "#1d2029"
+
+# Foregrounds (Off-White Wall Brick, Bright Chalk White & Mortar Gray)
+foreground = "#e2e4ec"
+dark_foreground = "#7d8291"
+light_foreground = "#eceef4"
+bright_foreground = "#f5f6fa"
+
+# Hyprland & Shell Active/Inactive Border Gradients (Full 6-Stop Prism Rainbow 45deg)
+hyprland_active_border = "rgba(e040fbee) rgba(6e56ffee) rgba(00d2ffee) rgba(38d97cee) rgba(ffb830ee) rgba(ff3b5cee) 45deg"
+hyprland_inactive_border = "rgba(1d2029cc)"
+
+# Semantic Colors (Dark Side Prism Spectrum — contrast verified on #111216)
+red = "#e63956"
+green = "#2ec474"
+yellow = "#f0a830"
+orange = "#ff7847"
+blue = "#2b95ff"
+magenta = "#d938c7"
+cyan = "#00b8e6"
+brown = "#a8836c"
+
+bright_red = "#ff5c77"
+bright_green = "#4ce090"
+bright_yellow = "#ffc252"
+bright_blue = "#5cb0ff"
+bright_magenta = "#f062e0"
+bright_cyan = "#3ad4ff"
+
+# Standard 16-Color ANSI Palette (Is There Anybody Out There? Specification)
+color0 = "#111216"
+color1 = "#e63956"
+color2 = "#2ec474"
+color3 = "#f0a830"
+color4 = "#2b95ff"
+color5 = "#d938c7"
+color6 = "#00b8e6"
+color7 = "#e2e4ec"
+color8 = "#1d2029"
+color9 = "#ff5c77"
+color10 = "#4ce090"
+color11 = "#ffc252"
+color12 = "#5cb0ff"
+color13 = "#f062e0"
+color14 = "#3ad4ff"
+color15 = "#f5f6fa"

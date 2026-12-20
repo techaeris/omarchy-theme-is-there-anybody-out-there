@@ -1,0 +1,21 @@
+# Is There Anybody Out There? — Custom Strata File Manager Palette
+# Strata follows Omarchy live via ~/.config/strata/settings.toml (mode = "omarchy"),
+# and this standalone palette registers "Is There Anybody Out There?" in Strata's Your Themes library.
+
+[[themes]]
+id = "is-there-anybody-out-there"
+name = "Is There Anybody Out There?"
+background = "#111216"
+surface = "#090a0d"
+text = "#e2e4ec"
+accent = "#00b8e6"
+danger = "#e63956"
+muted = "#1d2029"
+highlight = "#2c2740"
+border = "#1d2029"
+dim_text = "#7d8291"
+syntax_keyword = "#d938c7"
+syntax_string = "#2ec474"
+syntax_constant = "#f0a830"
+syntax_type = "#3ad4ff"
+syntax_preprocessor = "#2b95ff"
